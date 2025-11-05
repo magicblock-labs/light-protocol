@@ -416,6 +416,8 @@ pub enum ErrorCode {
     OneEpochPrefundingNotAllowed,
     #[msg("Duplicate mint index detected in inputs, outputs, or compressions")]
     DuplicateMint,
+    #[msg("CompressAndClose: Cannot use the same compressed output account for multiple closures")]
+    CompressAndCloseDuplicateOutput,
 }
 
 impl From<ErrorCode> for ProgramError {
