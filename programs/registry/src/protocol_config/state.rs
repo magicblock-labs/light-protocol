@@ -57,7 +57,7 @@ impl Default for ProtocolConfig {
             active_phase_length: 1000,
             report_work_phase_length: 100,
             network_fee: 5000,
-            cpi_context_size: 20 * 1024 + 8,
+            cpi_context_size: 14020,
             finalize_counter_limit: 100,
             place_holder: Pubkey::default(),
             address_network_fee: 10000,
